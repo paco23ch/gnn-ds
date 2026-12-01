@@ -6,8 +6,8 @@
 <script src="final_results_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="final_results_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="final_results_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="final_results_files/libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.9.38">
+<link href="final_results_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.10.18">
 
   <title>Dominating Graph Neural Networks for Efficient Recommender Systems</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -19,10 +19,13 @@
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
-    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: min(4vw, 1.5em);}
-    div.column{flex: auto; overflow-x: auto;}
+    div.columns{display: flex; gap: 1.5em;}
+    div.column{flex: auto;}
+    @media screen {
+    div.columns{gap: min(4vw, 1.5em);}
+    div.column{overflow-x: auto;}
+    }
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -31,7 +34,7 @@
       vertical-align: middle;
     }
   </style>
-  <link rel="stylesheet" href="final_results_files/libs/revealjs/dist/theme/quarto-900c7366d53f5923c01567c42f3da366.css">
+  <link rel="stylesheet" href="final_results_files/libs/revealjs/dist/theme/quarto-ae2a61028dc44d2266f9f15e09d1b9a8.css">
   <link href="final_results_files/libs/revealjs/plugin/quarto-line-highlight/line-highlight.css" rel="stylesheet">
   <link href="final_results_files/libs/revealjs/plugin/reveal-menu/menu.css" rel="stylesheet">
   <link href="final_results_files/libs/revealjs/plugin/reveal-menu/quarto-menu.css" rel="stylesheet">
@@ -771,89 +774,89 @@ Precision &amp;= \frac{TP}{TP + FN}
 </section>
 <section id="datasets" class="slide level2">
 <h2>Datasets</h2>
-<div id="63b8ed2c" class="cell" data-execution_count="1">
-<div class="cell-output cell-output-display" data-execution_count="2">
+<div id="404e5e48" class="cell" data-execution_count="1">
+<div class="cell-output cell-output-display" data-execution_count="1">
 <style type="text/css">
-#T_e52da_row0_col0, #T_e52da_row0_col1, #T_e52da_row0_col2, #T_e52da_row0_col3, #T_e52da_row0_col4, #T_e52da_row1_col0, #T_e52da_row1_col1, #T_e52da_row1_col2, #T_e52da_row1_col3, #T_e52da_row1_col4, #T_e52da_row2_col0, #T_e52da_row2_col1, #T_e52da_row2_col2, #T_e52da_row2_col3, #T_e52da_row2_col4, #T_e52da_row3_col0, #T_e52da_row3_col1, #T_e52da_row3_col2, #T_e52da_row3_col3, #T_e52da_row3_col4, #T_e52da_row4_col0, #T_e52da_row4_col1, #T_e52da_row4_col2, #T_e52da_row4_col3, #T_e52da_row4_col4, #T_e52da_row5_col0, #T_e52da_row5_col1, #T_e52da_row5_col2, #T_e52da_row5_col3, #T_e52da_row5_col4, #T_e52da_row6_col0, #T_e52da_row6_col1, #T_e52da_row6_col2, #T_e52da_row6_col3, #T_e52da_row6_col4, #T_e52da_row7_col0, #T_e52da_row7_col1, #T_e52da_row7_col2, #T_e52da_row7_col3, #T_e52da_row7_col4 {
+#T_ddcbe_row0_col0, #T_ddcbe_row0_col1, #T_ddcbe_row0_col2, #T_ddcbe_row0_col3, #T_ddcbe_row0_col4, #T_ddcbe_row1_col0, #T_ddcbe_row1_col1, #T_ddcbe_row1_col2, #T_ddcbe_row1_col3, #T_ddcbe_row1_col4, #T_ddcbe_row2_col0, #T_ddcbe_row2_col1, #T_ddcbe_row2_col2, #T_ddcbe_row2_col3, #T_ddcbe_row2_col4, #T_ddcbe_row3_col0, #T_ddcbe_row3_col1, #T_ddcbe_row3_col2, #T_ddcbe_row3_col3, #T_ddcbe_row3_col4, #T_ddcbe_row4_col0, #T_ddcbe_row4_col1, #T_ddcbe_row4_col2, #T_ddcbe_row4_col3, #T_ddcbe_row4_col4, #T_ddcbe_row5_col0, #T_ddcbe_row5_col1, #T_ddcbe_row5_col2, #T_ddcbe_row5_col3, #T_ddcbe_row5_col4, #T_ddcbe_row6_col0, #T_ddcbe_row6_col1, #T_ddcbe_row6_col2, #T_ddcbe_row6_col3, #T_ddcbe_row6_col4, #T_ddcbe_row7_col0, #T_ddcbe_row7_col1, #T_ddcbe_row7_col2, #T_ddcbe_row7_col3, #T_ddcbe_row7_col4 {
   text-align: right;
 }
 </style>
 
-<table id="T_e52da" class="caption-top">
+<table id="T_ddcbe" class="caption-top">
 <thead>
 <tr class="header">
 <th class="blank level0" data-quarto-table-cell-role="th">&nbsp;</th>
-<th id="T_e52da_level0_col0" class="col_heading level0 col0" data-quarto-table-cell-role="th">100K</th>
-<th id="T_e52da_level0_col1" class="col_heading level0 col1" data-quarto-table-cell-role="th">1M</th>
-<th id="T_e52da_level0_col2" class="col_heading level0 col2" data-quarto-table-cell-role="th">gowalla</th>
-<th id="T_e52da_level0_col3" class="col_heading level0 col3" data-quarto-table-cell-role="th">yelp</th>
-<th id="T_e52da_level0_col4" class="col_heading level0 col4" data-quarto-table-cell-role="th">amazon</th>
+<th id="T_ddcbe_level0_col0" class="col_heading level0 col0" data-quarto-table-cell-role="th">100K</th>
+<th id="T_ddcbe_level0_col1" class="col_heading level0 col1" data-quarto-table-cell-role="th">1M</th>
+<th id="T_ddcbe_level0_col2" class="col_heading level0 col2" data-quarto-table-cell-role="th">gowalla</th>
+<th id="T_ddcbe_level0_col3" class="col_heading level0 col3" data-quarto-table-cell-role="th">yelp</th>
+<th id="T_ddcbe_level0_col4" class="col_heading level0 col4" data-quarto-table-cell-role="th">amazon</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<th id="T_e52da_level0_row0" class="row_heading level0 row0" data-quarto-table-cell-role="th">Total Interactions</th>
-<td id="T_e52da_row0_col0" class="data row0 col0">100,836</td>
-<td id="T_e52da_row0_col1" class="data row0 col1">1,000,209</td>
-<td id="T_e52da_row0_col2" class="data row0 col2">1,027,370</td>
-<td id="T_e52da_row0_col3" class="data row0 col3">1,561,406</td>
-<td id="T_e52da_row0_col4" class="data row0 col4">2,984,108</td>
+<th id="T_ddcbe_level0_row0" class="row_heading level0 row0" data-quarto-table-cell-role="th">Total Interactions</th>
+<td id="T_ddcbe_row0_col0" class="data row0 col0">100,836</td>
+<td id="T_ddcbe_row0_col1" class="data row0 col1">1,000,209</td>
+<td id="T_ddcbe_row0_col2" class="data row0 col2">1,027,370</td>
+<td id="T_ddcbe_row0_col3" class="data row0 col3">1,561,406</td>
+<td id="T_ddcbe_row0_col4" class="data row0 col4">2,984,108</td>
 </tr>
 <tr class="even">
-<th id="T_e52da_level0_row1" class="row_heading level0 row1" data-quarto-table-cell-role="th">Total Items</th>
-<td id="T_e52da_row1_col0" class="data row1 col0">9,724</td>
-<td id="T_e52da_row1_col1" class="data row1 col1">3,706</td>
-<td id="T_e52da_row1_col2" class="data row1 col2">40,981</td>
-<td id="T_e52da_row1_col3" class="data row1 col3">38,048</td>
-<td id="T_e52da_row1_col4" class="data row1 col4">91,599</td>
+<th id="T_ddcbe_level0_row1" class="row_heading level0 row1" data-quarto-table-cell-role="th">Total Items</th>
+<td id="T_ddcbe_row1_col0" class="data row1 col0">9,724</td>
+<td id="T_ddcbe_row1_col1" class="data row1 col1">3,706</td>
+<td id="T_ddcbe_row1_col2" class="data row1 col2">40,981</td>
+<td id="T_ddcbe_row1_col3" class="data row1 col3">38,048</td>
+<td id="T_ddcbe_row1_col4" class="data row1 col4">91,599</td>
 </tr>
 <tr class="odd">
-<th id="T_e52da_level0_row2" class="row_heading level0 row2" data-quarto-table-cell-role="th">Total Nodes</th>
-<td id="T_e52da_row2_col0" class="data row2 col0">10,334</td>
-<td id="T_e52da_row2_col1" class="data row2 col1">9,746</td>
-<td id="T_e52da_row2_col2" class="data row2 col2">70,839</td>
-<td id="T_e52da_row2_col3" class="data row2 col3">69,716</td>
-<td id="T_e52da_row2_col4" class="data row2 col4">144,242</td>
+<th id="T_ddcbe_level0_row2" class="row_heading level0 row2" data-quarto-table-cell-role="th">Total Nodes</th>
+<td id="T_ddcbe_row2_col0" class="data row2 col0">10,334</td>
+<td id="T_ddcbe_row2_col1" class="data row2 col1">9,746</td>
+<td id="T_ddcbe_row2_col2" class="data row2 col2">70,839</td>
+<td id="T_ddcbe_row2_col3" class="data row2 col3">69,716</td>
+<td id="T_ddcbe_row2_col4" class="data row2 col4">144,242</td>
 </tr>
 <tr class="even">
-<th id="T_e52da_level0_row3" class="row_heading level0 row3" data-quarto-table-cell-role="th">Total Users</th>
-<td id="T_e52da_row3_col0" class="data row3 col0">610</td>
-<td id="T_e52da_row3_col1" class="data row3 col1">6,040</td>
-<td id="T_e52da_row3_col2" class="data row3 col2">29,858</td>
-<td id="T_e52da_row3_col3" class="data row3 col3">31,668</td>
-<td id="T_e52da_row3_col4" class="data row3 col4">52,643</td>
+<th id="T_ddcbe_level0_row3" class="row_heading level0 row3" data-quarto-table-cell-role="th">Total Users</th>
+<td id="T_ddcbe_row3_col0" class="data row3 col0">610</td>
+<td id="T_ddcbe_row3_col1" class="data row3 col1">6,040</td>
+<td id="T_ddcbe_row3_col2" class="data row3 col2">29,858</td>
+<td id="T_ddcbe_row3_col3" class="data row3 col3">31,668</td>
+<td id="T_ddcbe_row3_col4" class="data row3 col4">52,643</td>
 </tr>
 <tr class="odd">
-<th id="T_e52da_level0_row4" class="row_heading level0 row4" data-quarto-table-cell-role="th">Train Interactions</th>
-<td id="T_e52da_row4_col0" class="data row4 col0">81,200</td>
-<td id="T_e52da_row4_col1" class="data row4 col1">805,443</td>
-<td id="T_e52da_row4_col2" class="data row4 col2">845,292</td>
-<td id="T_e52da_row4_col3" class="data row4 col3">1,274,132</td>
-<td id="T_e52da_row4_col4" class="data row4 col4">2,429,444</td>
+<th id="T_ddcbe_level0_row4" class="row_heading level0 row4" data-quarto-table-cell-role="th">Train Interactions</th>
+<td id="T_ddcbe_row4_col0" class="data row4 col0">81,200</td>
+<td id="T_ddcbe_row4_col1" class="data row4 col1">805,443</td>
+<td id="T_ddcbe_row4_col2" class="data row4 col2">845,292</td>
+<td id="T_ddcbe_row4_col3" class="data row4 col3">1,274,132</td>
+<td id="T_ddcbe_row4_col4" class="data row4 col4">2,429,444</td>
 </tr>
 <tr class="even">
-<th id="T_e52da_level0_row5" class="row_heading level0 row5" data-quarto-table-cell-role="th">Train Items</th>
-<td id="T_e52da_row5_col0" class="data row5 col0">9,003</td>
-<td id="T_e52da_row5_col1" class="data row5 col1">3,682</td>
-<td id="T_e52da_row5_col2" class="data row5 col2">40,981</td>
-<td id="T_e52da_row5_col3" class="data row5 col3">38,048</td>
-<td id="T_e52da_row5_col4" class="data row5 col4">91,599</td>
+<th id="T_ddcbe_level0_row5" class="row_heading level0 row5" data-quarto-table-cell-role="th">Train Items</th>
+<td id="T_ddcbe_row5_col0" class="data row5 col0">9,003</td>
+<td id="T_ddcbe_row5_col1" class="data row5 col1">3,682</td>
+<td id="T_ddcbe_row5_col2" class="data row5 col2">40,981</td>
+<td id="T_ddcbe_row5_col3" class="data row5 col3">38,048</td>
+<td id="T_ddcbe_row5_col4" class="data row5 col4">91,599</td>
 </tr>
 <tr class="odd">
-<th id="T_e52da_level0_row6" class="row_heading level0 row6" data-quarto-table-cell-role="th">Train Nodes</th>
-<td id="T_e52da_row6_col0" class="data row6 col0">9,613</td>
-<td id="T_e52da_row6_col1" class="data row6 col1">9,722</td>
-<td id="T_e52da_row6_col2" class="data row6 col2">70,839</td>
-<td id="T_e52da_row6_col3" class="data row6 col3">69,716</td>
-<td id="T_e52da_row6_col4" class="data row6 col4">144,242</td>
+<th id="T_ddcbe_level0_row6" class="row_heading level0 row6" data-quarto-table-cell-role="th">Train Nodes</th>
+<td id="T_ddcbe_row6_col0" class="data row6 col0">9,613</td>
+<td id="T_ddcbe_row6_col1" class="data row6 col1">9,722</td>
+<td id="T_ddcbe_row6_col2" class="data row6 col2">70,839</td>
+<td id="T_ddcbe_row6_col3" class="data row6 col3">69,716</td>
+<td id="T_ddcbe_row6_col4" class="data row6 col4">144,242</td>
 </tr>
 <tr class="even">
-<th id="T_e52da_level0_row7" class="row_heading level0 row7" data-quarto-table-cell-role="th">Train Users</th>
-<td id="T_e52da_row7_col0" class="data row7 col0">610</td>
-<td id="T_e52da_row7_col1" class="data row7 col1">6,040</td>
-<td id="T_e52da_row7_col2" class="data row7 col2">29,858</td>
-<td id="T_e52da_row7_col3" class="data row7 col3">31,668</td>
-<td id="T_e52da_row7_col4" class="data row7 col4">52,643</td>
+<th id="T_ddcbe_level0_row7" class="row_heading level0 row7" data-quarto-table-cell-role="th">Train Users</th>
+<td id="T_ddcbe_row7_col0" class="data row7 col0">610</td>
+<td id="T_ddcbe_row7_col1" class="data row7 col1">6,040</td>
+<td id="T_ddcbe_row7_col2" class="data row7 col2">29,858</td>
+<td id="T_ddcbe_row7_col3" class="data row7 col3">31,668</td>
+<td id="T_ddcbe_row7_col4" class="data row7 col4">52,643</td>
 </tr>
 </tbody>
 </table>
@@ -869,13 +872,19 @@ Precision &amp;= \frac{TP}{TP + FN}
 <h2>Key experiment updates</h2>
 <ul>
 <li>Removed filtering on user-movie interaction rating, since <span class="math inline">\(BPR\)</span> is only about implicit rating in “seen” items</li>
-<li>Originally, we ran 100 trials, the set is running 200 and 300 in the latest</li>
-<li>Originally, we ran 10,000 epochs for training, but noticed 4,000 sufficed</li>
+<li>Originally, we ran
+<ul>
+<li>100 <strong>trials</strong>, the set is running 200 and 300 in the latest</li>
+<li>10,000 <strong>epochs</strong> for training, but noticed 4,000 sufficed</li>
+</ul></li>
 <li>Updated the Optuna pruner to make sure trials are pruned in with warmup time and minimum epochs</li>
-<li>Implemented early stoppage with patience=10 rather than running full epochs</li>
-<li>Implemented strict dominant set calculation mode to compare results to loose dominant sets</li>
-<li>Implemented structural sampling rather than sklearn train_test_split() for edges.</li>
-<li>Implemented directory structure and logged changes by experiment, saving trials, train, val, test results for comparison</li>
+<li>Implemented
+<ul>
+<li><strong>early stoppage</strong> with patience=10 rather than running full epochs</li>
+<li><strong>strict dominant</strong> set calculation mode to compare results to loose dominant sets</li>
+<li><strong>structural sampling</strong> rather than sklearn train_test_split() for edges.</li>
+<li><strong>directory structure</strong> and logged changes by experiment, saving trials, train, val, test results for comparison</li>
+</ul></li>
 </ul>
 </section>
 <section id="experiment-design" class="slide level2">
@@ -904,47 +913,60 @@ Precision &amp;= \frac{TP}{TP + FN}
 <li>The following hyper parameters were used:</li>
 </ul>
 <table class="caption-top">
+<colgroup>
+<col style="width: 33%">
+<col style="width: 33%">
+<col style="width: 33%">
+</colgroup>
 <thead>
 <tr class="header">
 <th>Hyperparameter</th>
 <th>Type</th>
-<th>Range</th>
+<th>Range/Values</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
 <td><code>n_layers</code></td>
 <td><code>IntDistribution</code></td>
-<td><span class="math inline">\([1,4]\)</span></td>
+<td>Range: <span class="math inline">\([1,4]\)</span></td>
 </tr>
 <tr class="even">
 <td><code>embedding_dim</code></td>
 <td><code>CategoricalDistribution</code></td>
-<td>[<span class="math inline">\(32, 64, 96, 128, 256\)</span>]</td>
+<td>Values: <span class="math inline">\([32, 64, 96, 128, 256]\)</span></td>
 </tr>
 <tr class="odd">
 <td><code>lr</code></td>
 <td><code>FloatDistribution</code> (log)</td>
-<td><span class="math inline">\([1x10^{-5}, 1x10^{-1}]\)</span></td>
+<td>Range: <span class="math inline">\([1x10^{-5}, 1x10^{-1}]\)</span></td>
 </tr>
 <tr class="even">
 <td><code>lambda_val</code></td>
 <td><code>FloatDistribution</code> (log)</td>
-<td><span class="math inline">\([1x10^{-6}, 1x10^{-1}]\)</span></td>
+<td>Range: <span class="math inline">\([1x10^{-6}, 1x10^{-1}]\)</span></td>
 </tr>
 <tr class="odd">
 <td><code>batch_size</code></td>
 <td><code>IntDistribution</code></td>
-<td>[<span class="math inline">\(512, 4096\)</span>]</td>
+<td>Range: <span class="math inline">\([512, 4096]\)</span></td>
 </tr>
 <tr class="even">
 <td><code>optimizer</code></td>
 <td><code>CategoricalDistribution</code></td>
-<td>[<code>Adam</code>, <code>RMSprop</code>, <code>SGD</code>]</td>
+<td>Values: [<code>Adam</code>, <code>RMSprop</code>, <code>SGD</code>]</td>
 </tr>
 </tbody>
 </table>
-</section></section>
+</section>
+<section id="runtimes-and-input-data" class="slide level2">
+<h2>Runtimes and input data</h2>
+<ul>
+<li>Total optimization run time: 55 days, 20:06:32 hours</li>
+<li>Optimization process ran on Markov (<code>RTX3090 GPU</code>)</li>
+</ul>
+
+<img data-src="all/total_run_time.png" class="r-stretch"></section></section>
 <section>
 <section id="inference-results" class="title-slide slide level1 center">
 <h1>Inference Results</h1>
@@ -1034,43 +1056,60 @@ Precision &amp;= \frac{TP}{TP + FN}
 </tbody>
 </table>
 </section>
-<section id="section" class="slide level2">
-<h2></h2>
+<section id="edges-vs.-metrics" class="slide level2">
+<h2>Edges vs.&nbsp;Metrics</h2>
 
-<img data-src="all/consolidated_experiments_hyperparmeters.png" class="r-stretch"></section>
-<section id="section-1" class="slide level2">
-<h2></h2>
+<img data-src="all/edges_best_ndcg.png" class="r-stretch"></section>
+<section id="edges-vs.-metrics-normalized" class="slide level2">
+<h2>Edges vs.&nbsp;Metrics (normalized)</h2>
 
-<img data-src="all/consolidated_experiments_inference_times.png" class="r-stretch"></section>
-<section id="section-2" class="slide level2">
-<h2></h2>
+<img data-src="all/edges_best_ndcg_normalized.png" class="r-stretch"></section>
+<section id="performance" class="slide level2">
+<h2>Performance</h2>
 
-<img data-src="all/consolidated_experiments_metrics_gt1080.png" class="r-stretch"></section>
-<section id="section-3" class="slide level2">
-<h2></h2>
+<img data-src="all/consolidated_experiments_inference_comparison.png" class="r-stretch"></section>
+<section id="performance-normalized" class="slide level2">
+<h2>Performance (normalized)</h2>
 
-<img data-src="all/consolidated_experiments_metrics_gt1080_no_rand.png" class="r-stretch"></section>
-<section id="section-4" class="slide level2">
-<h2></h2>
+<img data-src="all/consolidated_experiments_inference_comparison_normalized.png" class="r-stretch"></section>
+<section id="ndcg-comparison" class="slide level2">
+<h2>NDCG Comparison</h2>
 
-<img data-src="all/experiments_hyperparmeters.png" class="r-stretch"></section>
-<section id="section-5" class="slide level2">
-<h2></h2>
+<img data-src="all/consolidated_experiments_ndcg_comparison.png" class="r-stretch"></section>
+<section id="ndcg-comparison-normalized" class="slide level2">
+<h2>NDCG Comparison (normalized)</h2>
 
-<img data-src="all/consolidated_experiments_metrics_edge.png" class="r-stretch"></section>
-<section id="section-6" class="slide level2">
-<h2></h2>
+<img data-src="all/consolidated_experiments_ndcg_comparison_normalized.png" class="r-stretch"></section>
+<section id="model-parameters-normalized" class="slide level2">
+<h2>Model Parameters (normalized)</h2>
 
-<img data-src="all/consolidated_experiments_metrics_edge_no_rand.png" class="r-stretch"></section>
-<section id="section-7" class="slide level2">
-<h2></h2>
+<img data-src="all/consolidated_experiments_hyperparmeters_normalized.png" class="r-stretch"></section></section>
+<section>
+<section id="closing" class="title-slide slide level1 center">
+<h1>Closing</h1>
 
-<img data-src="all/consolidated_experiments_metrics_rtx3080.png" class="r-stretch"></section>
-<section id="section-8" class="slide level2">
-<h2></h2>
+</section>
+<section id="conclusions" class="slide level2">
+<h2>Conclusions</h2>
+<ul>
+<li>We have proven that dominant sets are an effective tool to achieve good models because from our experiments:
+<ul>
+<li>Most models trained with a reduced set, achieve a performance of at least 0.75 of the fully trained model</li>
+<li>Most of those models use train edges about a range from 0.33 to 0.67 of the full training dataset.</li>
+<li>Structural sampling along with different dominant sets provide a way to effectively train a model performing similarly</li>
+<li>We expected to see a topological reduction on the GNN model, with less layers, but for most models a single layer was enough to achieve this results.</li>
+<li>In general, model and embedding sizes as well as trainable parameters are similar among different dominant set configurations
+<ul>
+<li>Even in those which are NOT, the dominant set-trained models achieve the results described with smaller models.</li>
+</ul></li>
+</ul></li>
+<li>Even with the results presented above, we still have to consider the dataset generation time for the experiments, as it tends to consume a good amount of time.</li>
+</ul>
+</section>
+<section id="next-steps" class="slide level2">
+<h2>Next Steps</h2>
 
-
-<img data-src="all/consolidated_experiments_metrics_rtx3080_no_rand.png" class="r-stretch"></section></section>
+</section></section>
     </div>
   <div class="quarto-auto-generated-content" style="display: none;">
 <div class="footer footer-default">

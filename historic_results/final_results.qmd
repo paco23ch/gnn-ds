@@ -3,7 +3,7 @@ title: "Dominating Graph Neural Networks for Efficient Recommender Systems"
 subtitle: "Final Experiment Results"
 format:
   revealjs:
-    theme: beige
+    theme: default
     transition: slide
     slide-number: true
     controls: true
@@ -559,13 +559,15 @@ total_numbers.T.sort_index().style.format('{:,}').set_properties(
 ## Key experiment updates
 
 - Removed filtering on user-movie interaction rating, since $BPR$ is only about implicit rating in “seen” items
-- Originally, we ran 100 trials, the set is running 200 and 300 in the latest
-- Originally, we ran 10,000 epochs for training, but noticed 4,000 sufficed
+- Originally, we ran 
+    - 100 **trials**, the set is running 200 and 300 in the latest
+    - 10,000 **epochs** for training, but noticed 4,000 sufficed
 - Updated the Optuna pruner to make sure trials are pruned in with warmup time and minimum epochs
-- Implemented early stoppage with patience=10 rather than running full epochs
-- Implemented strict dominant set calculation mode to compare results to loose dominant sets
-- Implemented structural sampling rather than sklearn train_test_split() for edges.
-- Implemented directory structure and logged changes by experiment, saving trials, train, val, test results for comparison
+- Implemented 
+    - **early stoppage** with patience=10 rather than running full epochs
+    - **strict dominant** set calculation mode to compare results to loose dominant sets
+    - **structural sampling** rather than sklearn train_test_split() for edges.
+    - **directory structure** and logged changes by experiment, saving trials, train, val, test results for comparison
 
 ## Experiment design
 
@@ -585,15 +587,21 @@ $$1 \text{ full} + 3 \text{ dominance} * ( (2 \text{ loose/strict}) * 5 \text{ r
 
 - The following hyper parameters were used:
 
-|Hyperparameter|Type|Range|
+|Hyperparameter|Type|Range/Values|
 |--|--|--|
-|`n_layers` |`IntDistribution` |$[1,4]$|
-|`embedding_dim` |`CategoricalDistribution` |[$32, 64, 96, 128, 256$]|
-|`lr` |`FloatDistribution` (log) |$[1x10^{-5}, 1x10^{-1}]$|
-|`lambda_val` |`FloatDistribution` (log) |$[1x10^{-6}, 1x10^{-1}]$|
-|`batch_size` |`IntDistribution` |[$512, 4096$]|
-|`optimizer` |`CategoricalDistribution` | [`Adam`, `RMSprop`, `SGD`]|
+|`n_layers` |`IntDistribution` |Range: $[1,4]$|
+|`embedding_dim` |`CategoricalDistribution` |Values: $[32, 64, 96, 128, 256]$ |
+|`lr` |`FloatDistribution` (log) | Range: $[1x10^{-5}, 1x10^{-1}]$|
+|`lambda_val` |`FloatDistribution` (log) |Range: $[1x10^{-6}, 1x10^{-1}]$|
+|`batch_size` |`IntDistribution` |Range: $[512, 4096]$|
+|`optimizer` |`CategoricalDistribution` | Values: [`Adam`, `RMSprop`, `SGD`]|
 
+## Runtimes and input data
+
+- Total optimization run time:  55 days, 20:06:32 hours
+- Optimization process ran on Markov (`RTX3090 GPU`)
+
+![](all/total_run_time.png)
 
 # Inference Results
 
@@ -625,42 +633,47 @@ $$1 \text{ full} + 3 \text{ dominance} * ( (2 \text{ loose/strict}) * 5 \text{ r
 | **Driver Version** | 580.97 (WDDM) | N/A *(L4T / SMI 540.3.0)* | 580.178.04 |
 | **CUDA Version** | 13.0 | 12.2 | 13.0 |
 
-## 
+## Edges vs. Metrics
 
-![](all/consolidated_experiments_hyperparmeters.png)
+![](all/edges_best_ndcg.png)
 
-## 
+## Edges vs. Metrics (normalized)
 
-![](all/consolidated_experiments_inference_times.png)
+![](all/edges_best_ndcg_normalized.png)
 
-##
+## Performance
 
-![](all/consolidated_experiments_metrics_gt1080.png)
+![](all/consolidated_experiments_inference_comparison.png)
 
-##
+## Performance (normalized)
 
-![](all/consolidated_experiments_metrics_gt1080_no_rand.png)
+![](all/consolidated_experiments_inference_comparison_normalized.png)
 
-##
 
-![](all/experiments_hyperparmeters.png)
+## NDCG Comparison
 
-## 
+![](all/consolidated_experiments_ndcg_comparison.png)
 
-![](all/consolidated_experiments_metrics_edge.png)
+## NDCG Comparison (normalized)
 
-## 
+![](all/consolidated_experiments_ndcg_comparison_normalized.png)
 
-![](all/consolidated_experiments_metrics_edge_no_rand.png)
+## Model Parameters (normalized)
 
-## 
+![](all/consolidated_experiments_hyperparmeters_normalized.png)
 
-![](all/consolidated_experiments_metrics_rtx3080.png)
+# Closing
 
-## 
+## Conclusions
 
-![](all/consolidated_experiments_metrics_rtx3080_no_rand.png)
-
+- We have proven that dominant sets are an effective tool to achieve good models because from our experiments:
+    - Most models trained with a reduced set, achieve a performance of at least 0.75 of the fully trained model 
+    - Most of those models use train edges about a range from 0.33 to 0.67 of the full training dataset.
+    - Structural sampling along with different dominant sets provide a way to effectively train a model performing similarly
+    - We expected to see a topological reduction on the GNN model, with less layers, but for most models a single layer was enough to achieve this results.
+    - In general, model and embedding sizes as well as trainable parameters are similar among different dominant set configurations
+        - Even in those which are NOT, the dominant set-trained models achieve the results described with smaller models.
+- Even with the results presented above, we still have to consider the dataset generation time for the experiments, as it tends to consume a good amount of time.
 
 # Next Steps
 
