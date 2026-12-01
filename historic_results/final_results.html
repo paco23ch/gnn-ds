@@ -6,8 +6,8 @@
 <script src="final_results_files/libs/quarto-html/tippy.umd.min.js"></script>
 <link href="final_results_files/libs/quarto-html/tippy.css" rel="stylesheet">
 <link href="final_results_files/libs/quarto-html/light-border.css" rel="stylesheet">
-<link href="final_results_files/libs/quarto-html/quarto-syntax-highlighting-64a204ab8560d761af7679ceaba22944.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
-  <meta name="generator" content="quarto-1.10.18">
+<link href="final_results_files/libs/quarto-html/quarto-syntax-highlighting-15634bcf2e68342d4ad2dfa704d543f6.css" rel="stylesheet" id="quarto-text-highlighting-styles"><meta charset="utf-8">
+  <meta name="generator" content="quarto-1.9.38">
 
   <title>Dominating Graph Neural Networks for Efficient Recommender Systems</title>
   <meta name="apple-mobile-web-app-capable" content="yes">
@@ -19,13 +19,10 @@
     /* Default styles provided by pandoc.
     ** See https://pandoc.org/MANUAL.html#variables-for-html for config info.
     */
+    code{white-space: pre-wrap;}
     span.smallcaps{font-variant: small-caps;}
-    div.columns{display: flex; gap: 1.5em;}
-    div.column{flex: auto;}
-    @media screen {
-    div.columns{gap: min(4vw, 1.5em);}
-    div.column{overflow-x: auto;}
-    }
+    div.columns{display: flex; gap: min(4vw, 1.5em);}
+    div.column{flex: auto; overflow-x: auto;}
     div.hanging-indent{margin-left: 1.5em; text-indent: -1.5em;}
     ul.task-list{list-style: none;}
     ul.task-list li input[type="checkbox"] {
@@ -774,89 +771,89 @@ Precision &amp;= \frac{TP}{TP + FN}
 </section>
 <section id="datasets" class="slide level2">
 <h2>Datasets</h2>
-<div id="404e5e48" class="cell" data-execution_count="1">
-<div class="cell-output cell-output-display" data-execution_count="1">
+<div id="f4166424" class="cell" data-execution_count="1">
+<div class="cell-output cell-output-display" data-execution_count="5">
 <style type="text/css">
-#T_ddcbe_row0_col0, #T_ddcbe_row0_col1, #T_ddcbe_row0_col2, #T_ddcbe_row0_col3, #T_ddcbe_row0_col4, #T_ddcbe_row1_col0, #T_ddcbe_row1_col1, #T_ddcbe_row1_col2, #T_ddcbe_row1_col3, #T_ddcbe_row1_col4, #T_ddcbe_row2_col0, #T_ddcbe_row2_col1, #T_ddcbe_row2_col2, #T_ddcbe_row2_col3, #T_ddcbe_row2_col4, #T_ddcbe_row3_col0, #T_ddcbe_row3_col1, #T_ddcbe_row3_col2, #T_ddcbe_row3_col3, #T_ddcbe_row3_col4, #T_ddcbe_row4_col0, #T_ddcbe_row4_col1, #T_ddcbe_row4_col2, #T_ddcbe_row4_col3, #T_ddcbe_row4_col4, #T_ddcbe_row5_col0, #T_ddcbe_row5_col1, #T_ddcbe_row5_col2, #T_ddcbe_row5_col3, #T_ddcbe_row5_col4, #T_ddcbe_row6_col0, #T_ddcbe_row6_col1, #T_ddcbe_row6_col2, #T_ddcbe_row6_col3, #T_ddcbe_row6_col4, #T_ddcbe_row7_col0, #T_ddcbe_row7_col1, #T_ddcbe_row7_col2, #T_ddcbe_row7_col3, #T_ddcbe_row7_col4 {
+#T_63f94_row0_col0, #T_63f94_row0_col1, #T_63f94_row0_col2, #T_63f94_row0_col3, #T_63f94_row0_col4, #T_63f94_row1_col0, #T_63f94_row1_col1, #T_63f94_row1_col2, #T_63f94_row1_col3, #T_63f94_row1_col4, #T_63f94_row2_col0, #T_63f94_row2_col1, #T_63f94_row2_col2, #T_63f94_row2_col3, #T_63f94_row2_col4, #T_63f94_row3_col0, #T_63f94_row3_col1, #T_63f94_row3_col2, #T_63f94_row3_col3, #T_63f94_row3_col4, #T_63f94_row4_col0, #T_63f94_row4_col1, #T_63f94_row4_col2, #T_63f94_row4_col3, #T_63f94_row4_col4, #T_63f94_row5_col0, #T_63f94_row5_col1, #T_63f94_row5_col2, #T_63f94_row5_col3, #T_63f94_row5_col4, #T_63f94_row6_col0, #T_63f94_row6_col1, #T_63f94_row6_col2, #T_63f94_row6_col3, #T_63f94_row6_col4, #T_63f94_row7_col0, #T_63f94_row7_col1, #T_63f94_row7_col2, #T_63f94_row7_col3, #T_63f94_row7_col4 {
   text-align: right;
 }
 </style>
 
-<table id="T_ddcbe" class="caption-top">
+<table id="T_63f94" class="caption-top">
 <thead>
 <tr class="header">
 <th class="blank level0" data-quarto-table-cell-role="th">&nbsp;</th>
-<th id="T_ddcbe_level0_col0" class="col_heading level0 col0" data-quarto-table-cell-role="th">100K</th>
-<th id="T_ddcbe_level0_col1" class="col_heading level0 col1" data-quarto-table-cell-role="th">1M</th>
-<th id="T_ddcbe_level0_col2" class="col_heading level0 col2" data-quarto-table-cell-role="th">gowalla</th>
-<th id="T_ddcbe_level0_col3" class="col_heading level0 col3" data-quarto-table-cell-role="th">yelp</th>
-<th id="T_ddcbe_level0_col4" class="col_heading level0 col4" data-quarto-table-cell-role="th">amazon</th>
+<th id="T_63f94_level0_col0" class="col_heading level0 col0" data-quarto-table-cell-role="th">100K</th>
+<th id="T_63f94_level0_col1" class="col_heading level0 col1" data-quarto-table-cell-role="th">1M</th>
+<th id="T_63f94_level0_col2" class="col_heading level0 col2" data-quarto-table-cell-role="th">gowalla</th>
+<th id="T_63f94_level0_col3" class="col_heading level0 col3" data-quarto-table-cell-role="th">yelp</th>
+<th id="T_63f94_level0_col4" class="col_heading level0 col4" data-quarto-table-cell-role="th">amazon</th>
 </tr>
 </thead>
 <tbody>
 <tr class="odd">
-<th id="T_ddcbe_level0_row0" class="row_heading level0 row0" data-quarto-table-cell-role="th">Total Interactions</th>
-<td id="T_ddcbe_row0_col0" class="data row0 col0">100,836</td>
-<td id="T_ddcbe_row0_col1" class="data row0 col1">1,000,209</td>
-<td id="T_ddcbe_row0_col2" class="data row0 col2">1,027,370</td>
-<td id="T_ddcbe_row0_col3" class="data row0 col3">1,561,406</td>
-<td id="T_ddcbe_row0_col4" class="data row0 col4">2,984,108</td>
+<th id="T_63f94_level0_row0" class="row_heading level0 row0" data-quarto-table-cell-role="th">Total Interactions</th>
+<td id="T_63f94_row0_col0" class="data row0 col0">100,836</td>
+<td id="T_63f94_row0_col1" class="data row0 col1">1,000,209</td>
+<td id="T_63f94_row0_col2" class="data row0 col2">1,027,370</td>
+<td id="T_63f94_row0_col3" class="data row0 col3">1,561,406</td>
+<td id="T_63f94_row0_col4" class="data row0 col4">2,984,108</td>
 </tr>
 <tr class="even">
-<th id="T_ddcbe_level0_row1" class="row_heading level0 row1" data-quarto-table-cell-role="th">Total Items</th>
-<td id="T_ddcbe_row1_col0" class="data row1 col0">9,724</td>
-<td id="T_ddcbe_row1_col1" class="data row1 col1">3,706</td>
-<td id="T_ddcbe_row1_col2" class="data row1 col2">40,981</td>
-<td id="T_ddcbe_row1_col3" class="data row1 col3">38,048</td>
-<td id="T_ddcbe_row1_col4" class="data row1 col4">91,599</td>
+<th id="T_63f94_level0_row1" class="row_heading level0 row1" data-quarto-table-cell-role="th">Total Items</th>
+<td id="T_63f94_row1_col0" class="data row1 col0">9,724</td>
+<td id="T_63f94_row1_col1" class="data row1 col1">3,706</td>
+<td id="T_63f94_row1_col2" class="data row1 col2">40,981</td>
+<td id="T_63f94_row1_col3" class="data row1 col3">38,048</td>
+<td id="T_63f94_row1_col4" class="data row1 col4">91,599</td>
 </tr>
 <tr class="odd">
-<th id="T_ddcbe_level0_row2" class="row_heading level0 row2" data-quarto-table-cell-role="th">Total Nodes</th>
-<td id="T_ddcbe_row2_col0" class="data row2 col0">10,334</td>
-<td id="T_ddcbe_row2_col1" class="data row2 col1">9,746</td>
-<td id="T_ddcbe_row2_col2" class="data row2 col2">70,839</td>
-<td id="T_ddcbe_row2_col3" class="data row2 col3">69,716</td>
-<td id="T_ddcbe_row2_col4" class="data row2 col4">144,242</td>
+<th id="T_63f94_level0_row2" class="row_heading level0 row2" data-quarto-table-cell-role="th">Total Nodes</th>
+<td id="T_63f94_row2_col0" class="data row2 col0">10,334</td>
+<td id="T_63f94_row2_col1" class="data row2 col1">9,746</td>
+<td id="T_63f94_row2_col2" class="data row2 col2">70,839</td>
+<td id="T_63f94_row2_col3" class="data row2 col3">69,716</td>
+<td id="T_63f94_row2_col4" class="data row2 col4">144,242</td>
 </tr>
 <tr class="even">
-<th id="T_ddcbe_level0_row3" class="row_heading level0 row3" data-quarto-table-cell-role="th">Total Users</th>
-<td id="T_ddcbe_row3_col0" class="data row3 col0">610</td>
-<td id="T_ddcbe_row3_col1" class="data row3 col1">6,040</td>
-<td id="T_ddcbe_row3_col2" class="data row3 col2">29,858</td>
-<td id="T_ddcbe_row3_col3" class="data row3 col3">31,668</td>
-<td id="T_ddcbe_row3_col4" class="data row3 col4">52,643</td>
+<th id="T_63f94_level0_row3" class="row_heading level0 row3" data-quarto-table-cell-role="th">Total Users</th>
+<td id="T_63f94_row3_col0" class="data row3 col0">610</td>
+<td id="T_63f94_row3_col1" class="data row3 col1">6,040</td>
+<td id="T_63f94_row3_col2" class="data row3 col2">29,858</td>
+<td id="T_63f94_row3_col3" class="data row3 col3">31,668</td>
+<td id="T_63f94_row3_col4" class="data row3 col4">52,643</td>
 </tr>
 <tr class="odd">
-<th id="T_ddcbe_level0_row4" class="row_heading level0 row4" data-quarto-table-cell-role="th">Train Interactions</th>
-<td id="T_ddcbe_row4_col0" class="data row4 col0">81,200</td>
-<td id="T_ddcbe_row4_col1" class="data row4 col1">805,443</td>
-<td id="T_ddcbe_row4_col2" class="data row4 col2">845,292</td>
-<td id="T_ddcbe_row4_col3" class="data row4 col3">1,274,132</td>
-<td id="T_ddcbe_row4_col4" class="data row4 col4">2,429,444</td>
+<th id="T_63f94_level0_row4" class="row_heading level0 row4" data-quarto-table-cell-role="th">Train Interactions</th>
+<td id="T_63f94_row4_col0" class="data row4 col0">81,200</td>
+<td id="T_63f94_row4_col1" class="data row4 col1">805,443</td>
+<td id="T_63f94_row4_col2" class="data row4 col2">845,292</td>
+<td id="T_63f94_row4_col3" class="data row4 col3">1,274,132</td>
+<td id="T_63f94_row4_col4" class="data row4 col4">2,429,444</td>
 </tr>
 <tr class="even">
-<th id="T_ddcbe_level0_row5" class="row_heading level0 row5" data-quarto-table-cell-role="th">Train Items</th>
-<td id="T_ddcbe_row5_col0" class="data row5 col0">9,003</td>
-<td id="T_ddcbe_row5_col1" class="data row5 col1">3,682</td>
-<td id="T_ddcbe_row5_col2" class="data row5 col2">40,981</td>
-<td id="T_ddcbe_row5_col3" class="data row5 col3">38,048</td>
-<td id="T_ddcbe_row5_col4" class="data row5 col4">91,599</td>
+<th id="T_63f94_level0_row5" class="row_heading level0 row5" data-quarto-table-cell-role="th">Train Items</th>
+<td id="T_63f94_row5_col0" class="data row5 col0">9,003</td>
+<td id="T_63f94_row5_col1" class="data row5 col1">3,682</td>
+<td id="T_63f94_row5_col2" class="data row5 col2">40,981</td>
+<td id="T_63f94_row5_col3" class="data row5 col3">38,048</td>
+<td id="T_63f94_row5_col4" class="data row5 col4">91,599</td>
 </tr>
 <tr class="odd">
-<th id="T_ddcbe_level0_row6" class="row_heading level0 row6" data-quarto-table-cell-role="th">Train Nodes</th>
-<td id="T_ddcbe_row6_col0" class="data row6 col0">9,613</td>
-<td id="T_ddcbe_row6_col1" class="data row6 col1">9,722</td>
-<td id="T_ddcbe_row6_col2" class="data row6 col2">70,839</td>
-<td id="T_ddcbe_row6_col3" class="data row6 col3">69,716</td>
-<td id="T_ddcbe_row6_col4" class="data row6 col4">144,242</td>
+<th id="T_63f94_level0_row6" class="row_heading level0 row6" data-quarto-table-cell-role="th">Train Nodes</th>
+<td id="T_63f94_row6_col0" class="data row6 col0">9,613</td>
+<td id="T_63f94_row6_col1" class="data row6 col1">9,722</td>
+<td id="T_63f94_row6_col2" class="data row6 col2">70,839</td>
+<td id="T_63f94_row6_col3" class="data row6 col3">69,716</td>
+<td id="T_63f94_row6_col4" class="data row6 col4">144,242</td>
 </tr>
 <tr class="even">
-<th id="T_ddcbe_level0_row7" class="row_heading level0 row7" data-quarto-table-cell-role="th">Train Users</th>
-<td id="T_ddcbe_row7_col0" class="data row7 col0">610</td>
-<td id="T_ddcbe_row7_col1" class="data row7 col1">6,040</td>
-<td id="T_ddcbe_row7_col2" class="data row7 col2">29,858</td>
-<td id="T_ddcbe_row7_col3" class="data row7 col3">31,668</td>
-<td id="T_ddcbe_row7_col4" class="data row7 col4">52,643</td>
+<th id="T_63f94_level0_row7" class="row_heading level0 row7" data-quarto-table-cell-role="th">Train Users</th>
+<td id="T_63f94_row7_col0" class="data row7 col0">610</td>
+<td id="T_63f94_row7_col1" class="data row7 col1">6,040</td>
+<td id="T_63f94_row7_col2" class="data row7 col2">29,858</td>
+<td id="T_63f94_row7_col3" class="data row7 col3">31,668</td>
+<td id="T_63f94_row7_col4" class="data row7 col4">52,643</td>
 </tr>
 </tbody>
 </table>
@@ -986,7 +983,7 @@ Precision &amp;= \frac{TP}{TP + FN}
 <li>Passed the test set through the model</li>
 <li>Calculated:
 <ul>
-<li>Metrics</li>
+<li>Metrics <strong>(focused on NDCG as it’s harder to improve)</strong></li>
 <li>Inference time</li>
 <li>Model size</li>
 <li>Trainable parameters</li>
@@ -1092,22 +1089,50 @@ Precision &amp;= \frac{TP}{TP + FN}
 <section id="conclusions" class="slide level2">
 <h2>Conclusions</h2>
 <ul>
-<li>We have proven that dominant sets are an effective tool to achieve good models because from our experiments:
+<li>We have proven that <strong>dominant sets are an effective tool</strong> to achieve good models because from our experiments:
 <ul>
-<li>Most models trained with a reduced set, achieve a performance of at least 0.75 of the fully trained model</li>
-<li>Most of those models use train edges about a range from 0.33 to 0.67 of the full training dataset.</li>
-<li>Structural sampling along with different dominant sets provide a way to effectively train a model performing similarly</li>
-<li>We expected to see a topological reduction on the GNN model, with less layers, but for most models a single layer was enough to achieve this results.</li>
+<li>Most models trained with a reduced set, <strong>achieve a performance of at least 0.75 of the fully trained model</strong></li>
+<li>Most of those models use <strong>train edges about a range from 0.33 to 0.67</strong> of the full training dataset.</li>
+<li><strong>Structural sampling</strong> along with different dominant sets provide a way to effectively train a model performing similarly</li>
+<li>We expected to see a topological reduction on the GNN model, with less layers, but for most models <strong>a single layer was enough to achieve this results.</strong></li>
 <li>In general, model and embedding sizes as well as trainable parameters are similar among different dominant set configurations
 <ul>
 <li>Even in those which are NOT, the dominant set-trained models achieve the results described with smaller models.</li>
 </ul></li>
 </ul></li>
-<li>Even with the results presented above, we still have to consider the dataset generation time for the experiments, as it tends to consume a good amount of time.</li>
+<li>Even with the results presented above, we still have to consider the <strong>dominant set calculation time</strong> for the experiments, as it tends to consume a good amount of time.</li>
 </ul>
+</section></section>
+<section>
+<section id="next-steps" class="title-slide slide level1 center">
+<h1>Next Steps</h1>
+
 </section>
-<section id="next-steps" class="slide level2">
-<h2>Next Steps</h2>
+<section id="tutorial-comitee-only" class="slide level2">
+<h2>Tutorial comitee only</h2>
+<ul>
+<li>This semester:
+<ul>
+<li>Make final updates and publish paper with LightGCN and Dominant sets</li>
+</ul></li>
+<li>Next semester:
+<ul>
+<li>Continue thesis document and transfer information on LightGCN paper to thesis document</li>
+<li>Consolidate the probabilistic models into a single model with variations (code-wise) to experiment on</li>
+<li>Complete the Stanford course on Graph Neural Networks</li>
+<li>Look at alternative architectures that can handle Edge weighting
+<ul>
+<li>Explore Ego-networks, Dominating Ego-Newtorks and Dominating Ego-Centered Decomposition</li>
+<li>DiffPool, SAGPool, Cluster-GCN, GraphSAINT</li>
+<li>Graph-Transformer Networks (GTNs) / Graph ViTs</li>
+<li>Scalable Inception Graph Networks (SIGN)</li>
+</ul></li>
+<li>Side quests:
+<ul>
+<li>cuDF, cuGraph and rmm (RAPIDS memory management) instead of networkx could help improve performance on graph operations like calculating the Dominant Set.</li>
+</ul></li>
+</ul></li>
+</ul>
 
 </section></section>
     </div>
