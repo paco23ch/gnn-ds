@@ -660,3 +660,22 @@ $$1 \text{ full} + 3 \text{ dominance} * ( (2 \text{ loose/strict}) * 5 \text{ r
 ## 
 
 ![](all/consolidated_experiments_metrics_rtx3080_no_rand.png)
+
+
+# Next Steps
+
+## Tutorial comitee only
+
+- This semester:
+    - Make final updates and publish paper with LightGCN and Dominant sets
+- Next semester:
+    - Continue thesis document and transfer information on LightGCN paper to thesis document
+    - Consolidate the probabilistic models into a single model with variations (code-wise) to experiment on
+    - Complete the Stanford course on Graph Neural Networks
+    - Look at alternative architectures that can handle Edge weighting 
+        - Explore Ego-networks, Dominating Ego-Newtorks and Dominating Ego-Centered Decomposition
+        - DiffPool, SAGPool, Cluster-GCN, GraphSAINT
+        - Graph-Transformer Networks (GTNs) / Graph ViTs
+        - Scalable Inception Graph Networks (SIGN)
+    - Side quests:
+        - Seems like using cuDF, cuGraph and rmm (RAPIDS memory management) instead of networkx could help improve performance on graph operations like calculating the Dominant Set, but had issues when setting it up.
