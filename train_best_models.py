@@ -58,8 +58,6 @@ logging.basicConfig(
 )
 
 
-<<<<<<< HEAD
-=======
 # Helper function to train, calculate size, and save
 def train_and_save(train_ei, train_sparse_ei, current_exp_name):
     return_value = {}
@@ -132,7 +130,6 @@ def train_and_save(train_ei, train_sparse_ei, current_exp_name):
     
     return return_value 
 
->>>>>>> 30bb339d6d2240709eb4d6faeed1ab4bf9bf7690
 for exp_name in train_df['experiment_grp'].unique():
     set_seed(42)
 
