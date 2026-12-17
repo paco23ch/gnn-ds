@@ -1,0 +1,198 @@
+2026-12-17 02:39:25,258 - helper_functions - INFO - Processing dataset: e_100K
+2026-12-17 02:39:25,425 - helper_functions - INFO - Users: 610, Items: 9742
+2026-12-17 02:39:25,425 - helper_functions - INFO - Edge index: torch.Size([2, 100836])
+2026-12-17 02:39:25,425 - helper_functions - INFO - **** Generating the graph:
+2026-12-17 02:39:25,507 - helper_functions - INFO - Number of unique users: 610
+2026-12-17 02:39:25,508 - helper_functions - INFO - Number of unique items: 9724
+2026-12-17 02:39:25,508 - helper_functions - INFO - Number of nodes: 10334
+2026-12-17 02:39:25,510 - helper_functions - INFO - Number of edges: 100836
+2026-12-17 02:39:25,598 - helper_functions - INFO - **** Training e_100K_1c1dcs
+2026-12-17 02:39:25,598 - helper_functions - INFO -   ** 1-Dominant stats:
+2026-12-17 02:39:25,598 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 02:39:25,598 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 02:39:25,599 - helper_functions - INFO - **** Getting 65267 random set edges
+2026-12-17 02:39:25,624 - helper_functions - INFO - **** Initializing e_100K_1c1dcs_rand
+2026-12-17 02:39:26,065 - helper_functions - INFO - **** Setting up the model e_100K_1c1dcs_rand
+2026-12-17 02:39:26,131 - helper_functions - INFO - [e_100K_1c1dcs_rand] Params: 2,650,112 | Trainable params: 2,650,112 |Size: 10.1094 MB
+2026-12-17 02:39:26,131 - helper_functions - INFO - **** Training the model e_100K_1c1dcs_rand
+2026-12-17 02:39:43,821 - experiment_functions - INFO - Early stopping at epoch 1200. Best Metrics: (np.float64(0.11188158384218225), np.float64(0.05598360655737706), np.float64(0.09359848806569797))
+2026-12-17 02:39:43,831 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_100K_1c1dcs_rand.pt
+2026-12-17 02:39:43,834 - helper_functions - INFO - **** Training e_100K_1c2dcs
+2026-12-17 02:39:43,834 - helper_functions - INFO -   ** 2-Dominant stats:
+2026-12-17 02:39:43,834 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 02:39:43,834 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 02:39:43,834 - helper_functions - INFO - **** Getting 67885 random set edges
+2026-12-17 02:39:43,859 - helper_functions - INFO - **** Initializing e_100K_1c2dcs_rand
+2026-12-17 02:39:43,860 - helper_functions - INFO - **** Setting up the model e_100K_1c2dcs_rand
+2026-12-17 02:39:43,880 - helper_functions - INFO - [e_100K_1c2dcs_rand] Params: 2,650,112 | Trainable params: 2,650,112 |Size: 10.1094 MB
+2026-12-17 02:39:43,880 - helper_functions - INFO - **** Training the model e_100K_1c2dcs_rand
+2026-12-17 02:40:00,693 - experiment_functions - INFO - Early stopping at epoch 1500. Best Metrics: (np.float64(0.1159795998909724), np.float64(0.05868852459016393), np.float64(0.09560071736108429))
+2026-12-17 02:40:00,698 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_100K_1c2dcs_rand.pt
+2026-12-17 02:40:00,703 - helper_functions - INFO - **** Training e_100K_1c3dcs
+2026-12-17 02:40:00,703 - helper_functions - INFO -   ** 3-Dominant stats:
+2026-12-17 02:40:00,703 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 02:40:00,703 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 02:40:00,703 - helper_functions - INFO - **** Getting 70319 random set edges
+2026-12-17 02:40:00,727 - helper_functions - INFO - **** Initializing e_100K_1c3dcs_rand
+2026-12-17 02:40:00,728 - helper_functions - INFO - **** Setting up the model e_100K_1c3dcs_rand
+2026-12-17 02:40:00,746 - helper_functions - INFO - [e_100K_1c3dcs_rand] Params: 2,650,112 | Trainable params: 2,650,112 |Size: 10.1094 MB
+2026-12-17 02:40:00,747 - helper_functions - INFO - **** Training the model e_100K_1c3dcs_rand
+2026-12-17 02:40:44,783 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_100K_1c3dcs_rand.pt
+2026-12-17 02:40:44,788 - helper_functions - INFO - Processing dataset: e_1M
+2026-12-17 02:40:50,305 - helper_functions - INFO - Users: 6040, Items: 3883
+2026-12-17 02:40:50,305 - helper_functions - INFO - Edge index: torch.Size([2, 1000209])
+2026-12-17 02:40:50,305 - helper_functions - INFO - **** Generating the graph:
+2026-12-17 02:40:51,472 - helper_functions - INFO - Number of unique users: 6040
+2026-12-17 02:40:51,481 - helper_functions - INFO - Number of unique items: 3706
+2026-12-17 02:40:51,481 - helper_functions - INFO - Number of nodes: 9746
+2026-12-17 02:40:51,486 - helper_functions - INFO - Number of edges: 1000209
+2026-12-17 02:40:51,856 - helper_functions - INFO - **** Training e_1M_1c1dcs
+2026-12-17 02:40:51,856 - helper_functions - INFO -   ** 1-Dominant stats:
+2026-12-17 02:40:51,856 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 02:40:51,856 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 02:40:51,856 - helper_functions - INFO - **** Getting 190231 random set edges
+2026-12-17 02:40:52,032 - helper_functions - INFO - **** Initializing e_1M_1c1dcs_rand
+2026-12-17 02:40:52,034 - helper_functions - INFO - **** Setting up the model e_1M_1c1dcs_rand
+2026-12-17 02:40:52,050 - helper_functions - INFO - [e_1M_1c1dcs_rand] Params: 1,270,144 | Trainable params: 1,270,144 |Size: 4.8452 MB
+2026-12-17 02:40:52,050 - helper_functions - INFO - **** Training the model e_1M_1c1dcs_rand
+2026-12-17 02:41:43,531 - experiment_functions - INFO - Early stopping at epoch 1600. Best Metrics: (np.float64(0.06468478494738564), np.float64(0.03808774834437086), np.float64(0.05715392752318006))
+2026-12-17 02:41:43,534 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_1M_1c1dcs_rand.pt
+2026-12-17 02:41:43,538 - helper_functions - INFO - **** Training e_1M_1c2dcs
+2026-12-17 02:41:43,539 - helper_functions - INFO -   ** 2-Dominant stats:
+2026-12-17 02:41:43,539 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 02:41:43,539 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 02:41:43,539 - helper_functions - INFO - **** Getting 202263 random set edges
+2026-12-17 02:41:43,730 - helper_functions - INFO - **** Initializing e_1M_1c2dcs_rand
+2026-12-17 02:41:43,732 - helper_functions - INFO - **** Setting up the model e_1M_1c2dcs_rand
+2026-12-17 02:41:43,737 - helper_functions - INFO - [e_1M_1c2dcs_rand] Params: 635,072 | Trainable params: 635,072 |Size: 2.4226 MB
+2026-12-17 02:41:43,737 - helper_functions - INFO - **** Training the model e_1M_1c2dcs_rand
+2026-12-17 02:42:43,876 - experiment_functions - INFO - Early stopping at epoch 2200. Best Metrics: (np.float64(0.06540896006086855), np.float64(0.03806291390728477), np.float64(0.05668416160808961))
+2026-12-17 02:42:43,878 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_1M_1c2dcs_rand.pt
+2026-12-17 02:42:43,883 - helper_functions - INFO - **** Training e_1M_1c3dcs
+2026-12-17 02:42:43,883 - helper_functions - INFO -   ** 3-Dominant stats:
+2026-12-17 02:42:43,883 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 02:42:43,883 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 02:42:43,883 - helper_functions - INFO - **** Getting 221091 random set edges
+2026-12-17 02:42:44,061 - helper_functions - INFO - **** Initializing e_1M_1c3dcs_rand
+2026-12-17 02:42:44,063 - helper_functions - INFO - **** Setting up the model e_1M_1c3dcs_rand
+2026-12-17 02:42:44,066 - helper_functions - INFO - [e_1M_1c3dcs_rand] Params: 317,536 | Trainable params: 317,536 |Size: 1.2113 MB
+2026-12-17 02:42:44,066 - helper_functions - INFO - **** Training the model e_1M_1c3dcs_rand
+2026-12-17 02:43:06,517 - experiment_functions - INFO - Early stopping at epoch 800. Best Metrics: (np.float64(0.07095397431803115), np.float64(0.041117549668874175), np.float64(0.06063850607046044))
+2026-12-17 02:43:06,518 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_1M_1c3dcs_rand.pt
+2026-12-17 02:43:06,524 - helper_functions - INFO - Processing dataset: e_amazon
+2026-12-17 02:43:07,222 - helper_functions - INFO - Users: 52643, Items: 91599
+2026-12-17 02:43:07,222 - helper_functions - INFO - Edge index: torch.Size([2, 2984108])
+2026-12-17 02:43:07,222 - helper_functions - INFO - **** Generating the graph:
+2026-12-17 02:43:13,996 - helper_functions - INFO - Number of unique users: 52643
+2026-12-17 02:43:14,051 - helper_functions - INFO - Number of unique items: 91599
+2026-12-17 02:43:14,051 - helper_functions - INFO - Number of nodes: 144242
+2026-12-17 02:43:14,120 - helper_functions - INFO - Number of edges: 2984108
+2026-12-17 02:43:15,268 - helper_functions - INFO - **** Training e_amazon_1c1dcs
+2026-12-17 02:43:15,268 - helper_functions - INFO -   ** 1-Dominant stats:
+2026-12-17 02:43:15,268 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 02:43:15,268 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 02:43:15,268 - helper_functions - INFO - **** Getting 858585 random set edges
+2026-12-17 02:43:16,159 - helper_functions - INFO - **** Initializing e_amazon_1c1dcs_rand
+2026-12-17 02:43:16,165 - helper_functions - INFO - **** Setting up the model e_amazon_1c1dcs_rand
+2026-12-17 02:43:16,308 - helper_functions - INFO - [e_amazon_1c1dcs_rand] Params: 18,462,976 | Trainable params: 18,462,976 |Size: 70.4307 MB
+2026-12-17 02:43:16,308 - helper_functions - INFO - **** Training the model e_amazon_1c1dcs_rand
+2026-12-17 03:05:39,493 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_amazon_1c1dcs_rand.pt
+2026-12-17 03:05:39,498 - helper_functions - INFO - **** Training e_amazon_1c2dcs
+2026-12-17 03:05:39,498 - helper_functions - INFO -   ** 2-Dominant stats:
+2026-12-17 03:05:39,498 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 03:05:39,498 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 03:05:39,498 - helper_functions - INFO - **** Getting 1124712 random set edges
+2026-12-17 03:05:40,646 - helper_functions - INFO - **** Initializing e_amazon_1c2dcs_rand
+2026-12-17 03:05:40,652 - helper_functions - INFO - **** Setting up the model e_amazon_1c2dcs_rand
+2026-12-17 03:05:40,813 - helper_functions - INFO - [e_amazon_1c2dcs_rand] Params: 18,462,976 | Trainable params: 18,462,976 |Size: 70.4307 MB
+2026-12-17 03:05:40,813 - helper_functions - INFO - **** Training the model e_amazon_1c2dcs_rand
+2026-12-17 03:22:15,900 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_amazon_1c2dcs_rand.pt
+2026-12-17 03:22:15,905 - helper_functions - INFO - **** Training e_amazon_1c3dcs
+2026-12-17 03:22:15,905 - helper_functions - INFO -   ** 3-Dominant stats:
+2026-12-17 03:22:15,906 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 03:22:15,906 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 03:22:15,906 - helper_functions - INFO - **** Getting 1334179 random set edges
+2026-12-17 03:22:17,254 - helper_functions - INFO - **** Initializing e_amazon_1c3dcs_rand
+2026-12-17 03:22:17,260 - helper_functions - INFO - **** Setting up the model e_amazon_1c3dcs_rand
+2026-12-17 03:22:17,428 - helper_functions - INFO - [e_amazon_1c3dcs_rand] Params: 18,462,976 | Trainable params: 18,462,976 |Size: 70.4307 MB
+2026-12-17 03:22:17,428 - helper_functions - INFO - **** Training the model e_amazon_1c3dcs_rand
+2026-12-17 03:35:38,068 - experiment_functions - INFO - Early stopping at epoch 3550. Best Metrics: (np.float64(0.02831741641323929), np.float64(0.006037839788765838), np.float64(0.016648397367173697))
+2026-12-17 03:35:38,097 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_amazon_1c3dcs_rand.pt
+2026-12-17 03:35:38,103 - helper_functions - INFO - Processing dataset: e_gowalla
+2026-12-17 03:35:38,316 - helper_functions - INFO - Users: 29858, Items: 40981
+2026-12-17 03:35:38,316 - helper_functions - INFO - Edge index: torch.Size([2, 1027370])
+2026-12-17 03:35:38,318 - helper_functions - INFO - **** Generating the graph:
+2026-12-17 03:35:40,205 - helper_functions - INFO - Number of unique users: 29858
+2026-12-17 03:35:40,219 - helper_functions - INFO - Number of unique items: 40981
+2026-12-17 03:35:40,219 - helper_functions - INFO - Number of nodes: 70839
+2026-12-17 03:35:40,250 - helper_functions - INFO - Number of edges: 1027370
+2026-12-17 03:35:40,721 - helper_functions - INFO - **** Training e_gowalla_1c1dcs
+2026-12-17 03:35:40,721 - helper_functions - INFO -   ** 1-Dominant stats:
+2026-12-17 03:35:40,721 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 03:35:40,721 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 03:35:40,721 - helper_functions - INFO - **** Getting 368544 random set edges
+2026-12-17 03:35:41,211 - helper_functions - INFO - **** Initializing e_gowalla_1c1dcs_rand
+2026-12-17 03:35:41,214 - helper_functions - INFO - **** Setting up the model e_gowalla_1c1dcs_rand
+2026-12-17 03:35:41,290 - helper_functions - INFO - [e_gowalla_1c1dcs_rand] Params: 6,800,544 | Trainable params: 6,800,544 |Size: 25.9420 MB
+2026-12-17 03:35:41,290 - helper_functions - INFO - **** Training the model e_gowalla_1c1dcs_rand
+2026-12-17 03:43:23,580 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_gowalla_1c1dcs_rand.pt
+2026-12-17 03:43:23,585 - helper_functions - INFO - **** Training e_gowalla_1c2dcs
+2026-12-17 03:43:23,585 - helper_functions - INFO -   ** 2-Dominant stats:
+2026-12-17 03:43:23,585 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 03:43:23,585 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 03:43:23,585 - helper_functions - INFO - **** Getting 476715 random set edges
+2026-12-17 03:43:23,995 - helper_functions - INFO - **** Initializing e_gowalla_1c2dcs_rand
+2026-12-17 03:43:23,998 - helper_functions - INFO - **** Setting up the model e_gowalla_1c2dcs_rand
+2026-12-17 03:43:24,049 - helper_functions - INFO - [e_gowalla_1c2dcs_rand] Params: 6,800,544 | Trainable params: 6,800,544 |Size: 25.9420 MB
+2026-12-17 03:43:24,049 - helper_functions - INFO - **** Training the model e_gowalla_1c2dcs_rand
+2026-12-17 03:51:48,805 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_gowalla_1c2dcs_rand.pt
+2026-12-17 03:51:48,811 - helper_functions - INFO - **** Training e_gowalla_1c3dcs
+2026-12-17 03:51:48,811 - helper_functions - INFO -   ** 3-Dominant stats:
+2026-12-17 03:51:48,811 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 03:51:48,811 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 03:51:48,811 - helper_functions - INFO - **** Getting 558671 random set edges
+2026-12-17 03:51:49,334 - helper_functions - INFO - **** Initializing e_gowalla_1c3dcs_rand
+2026-12-17 03:51:49,337 - helper_functions - INFO - **** Setting up the model e_gowalla_1c3dcs_rand
+2026-12-17 03:51:49,452 - helper_functions - INFO - [e_gowalla_1c3dcs_rand] Params: 18,134,784 | Trainable params: 18,134,784 |Size: 69.1787 MB
+2026-12-17 03:51:49,452 - helper_functions - INFO - **** Training the model e_gowalla_1c3dcs_rand
+2026-12-17 04:02:59,419 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_gowalla_1c3dcs_rand.pt
+2026-12-17 04:02:59,425 - helper_functions - INFO - Processing dataset: e_yelp
+2026-12-17 04:02:59,832 - helper_functions - INFO - Users: 31668, Items: 38048
+2026-12-17 04:02:59,833 - helper_functions - INFO - Edge index: torch.Size([2, 1561406])
+2026-12-17 04:02:59,834 - helper_functions - INFO - **** Generating the graph:
+2026-12-17 04:03:02,107 - helper_functions - INFO - Number of unique users: 31668
+2026-12-17 04:03:02,129 - helper_functions - INFO - Number of unique items: 38048
+2026-12-17 04:03:02,129 - helper_functions - INFO - Number of nodes: 69716
+2026-12-17 04:03:02,158 - helper_functions - INFO - Number of edges: 1561406
+2026-12-17 04:03:02,746 - helper_functions - INFO - **** Training e_yelp_1c1dcs
+2026-12-17 04:03:02,746 - helper_functions - INFO -   ** 1-Dominant stats:
+2026-12-17 04:03:02,746 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 04:03:02,746 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 04:03:02,747 - helper_functions - INFO - **** Getting 421521 random set edges
+2026-12-17 04:03:03,174 - helper_functions - INFO - **** Initializing e_yelp_1c1dcs_rand
+2026-12-17 04:03:03,177 - helper_functions - INFO - **** Setting up the model e_yelp_1c1dcs_rand
+2026-12-17 04:03:03,190 - helper_functions - INFO - [e_yelp_1c1dcs_rand] Params: 2,230,912 | Trainable params: 2,230,912 |Size: 8.5103 MB
+2026-12-17 04:03:03,190 - helper_functions - INFO - **** Training the model e_yelp_1c1dcs_rand
+2026-12-17 04:10:50,918 - experiment_functions - INFO - Early stopping at epoch 3700. Best Metrics: (np.float64(0.0326404503255663), np.float64(0.006744979158772261), np.float64(0.018691361262132018))
+2026-12-17 04:10:50,922 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_yelp_1c1dcs_rand.pt
+2026-12-17 04:10:50,927 - helper_functions - INFO - **** Training e_yelp_1c2dcs
+2026-12-17 04:10:50,927 - helper_functions - INFO -   ** 2-Dominant stats:
+2026-12-17 04:10:50,927 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 04:10:50,927 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 04:10:50,927 - helper_functions - INFO - **** Getting 575241 random set edges
+2026-12-17 04:10:51,484 - helper_functions - INFO - **** Initializing e_yelp_1c2dcs_rand
+2026-12-17 04:10:51,488 - helper_functions - INFO - **** Setting up the model e_yelp_1c2dcs_rand
+2026-12-17 04:10:51,531 - helper_functions - INFO - [e_yelp_1c2dcs_rand] Params: 4,461,824 | Trainable params: 4,461,824 |Size: 17.0205 MB
+2026-12-17 04:10:51,531 - helper_functions - INFO - **** Training the model e_yelp_1c2dcs_rand
+2026-12-17 04:17:35,557 - experiment_functions - INFO - Early stopping at epoch 2900. Best Metrics: (np.float64(0.03309891865369688), np.float64(0.0069660224832638635), np.float64(0.018851305013835102))
+2026-12-17 04:17:35,564 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_yelp_1c2dcs_rand.pt
+2026-12-17 04:17:35,571 - helper_functions - INFO - **** Training e_yelp_1c3dcs
+2026-12-17 04:17:35,572 - helper_functions - INFO -   ** 3-Dominant stats:
+2026-12-17 04:17:35,572 - helper_functions - INFO -   ** Finding the dominant set:
+2026-12-17 04:17:35,572 - helper_functions - INFO -   ** Getting the trainable edges:
+2026-12-17 04:17:35,572 - helper_functions - INFO - **** Getting 694008 random set edges
+2026-12-17 04:17:36,238 - helper_functions - INFO - **** Initializing e_yelp_1c3dcs_rand
+2026-12-17 04:17:36,241 - helper_functions - INFO - **** Setting up the model e_yelp_1c3dcs_rand
+2026-12-17 04:17:36,255 - helper_functions - INFO - [e_yelp_1c3dcs_rand] Params: 2,230,912 | Trainable params: 2,230,912 |Size: 8.5103 MB
+2026-12-17 04:17:36,255 - helper_functions - INFO - **** Training the model e_yelp_1c3dcs_rand
+2026-12-17 04:25:28,004 - helper_functions - INFO - Saved checkpoint: historic_results/all/saved_model_e_yelp_1c3dcs_rand.pt
